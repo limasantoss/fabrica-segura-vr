@@ -1,0 +1,108 @@
+RELATORIO TECNICO - FABRICA SEGURA VR
+
+SECAO 1 - Identificacao
+
+Aluno: Igor Lima
+Projeto: Fabrica Segura VR
+Nome tecnico: FabricaSeguraVR
+Trilha: Web 3 Metaverso/XR
+Tema: Simulacao de treinamento de seguranca em ambiente industrial virtual
+
+SECAO 2 - Conceito do Projeto
+
+Fabrica Segura VR foi concebido como um ambiente de treinamento inspirado em Smart Factory, com foco em seguranca operacional. A proposta e colocar o usuario em uma sala industrial virtual para observar uma linha de producao, reconhecer elementos de risco e interagir com um botao de emergencia. No contexto de metaverso/XR, o projeto representa uma aplicacao de treinamento profissional remoto e imersivo, em que o ambiente virtual substitui ou complementa a apresentacao de protocolos de seguranca em um espaco fisico.
+
+SECAO 3 - Configuracao Tecnica do Projeto
+
+- Engine utilizada: Unity 6000.3.13f1 LTS
+- Pipeline grafico: Universal 3D / URP
+- Plataforma alvo: Android / Meta Quest
+- Gerenciamento XR: XR Plugin Management
+- Runtime XR: OpenXR
+- Initialize XR on Startup: habilitado para Standalone e Android
+- Navegacao local no Editor: movimentacao para PC/Editor com teclado e mouse
+- Cena principal: Assets/FabricaSeguraVR/Scenes/FabricaSegura_Main.unity
+
+SECAO 4 - Assets e Elementos da Cena
+
+- Chao_Industrial: base navegavel da fabrica, usada como referencia de circulacao.
+- Paredes: composicao de fechamento com destaque para Parede_Fundo, Parede_Esquerda e Parede_Direita.
+- Teto/fechamento: nesta versao, o fechamento visual da sala e sustentado principalmente pelas paredes e pela composicao de iluminacao superior, sem um GameObject dedicado explicitamente nomeado como teto.
+- Esteira_Producao: elemento central da linha de producao, reforcando o tema industrial.
+- Maquina_Principal: estrutura principal da Smart Factory, associada ao fluxo da esteira.
+- Caixas_Produto: objetos cenograficos que ajudam a representar o fluxo fabril.
+- Botao_Emergencia: ponto principal de interacao funcional do projeto.
+- Painel_Controle: superficie de status e mensagens operacionais.
+- Luz_Status: referencia visual para indicar condicao normal ou de emergencia.
+- Texto_Instrucao: mensagem exibida ao usuario para orientar a interacao.
+- Placas_Seguranca: conjunto de avisos de seguranca incorporados ao ambiente.
+
+SECAO 5 - Hierarquia de GameObjects
+
+A cena foi organizada por grupos logicos para facilitar manutencao e leitura:
+
+- MANAGEMENT: objetos de gerenciamento geral da cena e configuracoes auxiliares.
+- PLAYER: estrutura do jogador, camera principal e componentes de navegacao.
+- ENVIRONMENT: chao, paredes e elementos estruturais do ambiente.
+- SMART_FACTORY: maquina, esteira, caixas e objetos da linha industrial.
+- INTERACTABLES: botao de emergencia e objetos diretamente relacionados a interacao.
+- UI_WORLD: textos e placas posicionados dentro do mundo 3D.
+
+SECAO 6 - Sistema de Interacao
+
+O sistema principal de interacao esta concentrado no script BotaoEmergenciaInterativo.cs. Esse componente controla a leitura da tecla E quando o jogador esta proximo do equipamento, alternando o estado entre normal e emergencia. Quando acionado, o script atualiza mensagens de texto e altera materiais visuais de elementos como botao, status, esteira, maquina e painel. Ao pressionar E novamente, o sistema retorna ao estado normal.
+
+O deslocamento do usuario no Editor e feito pelo script PCPlayerController.cs. Esse componente permite:
+
+- W/A/S/D para movimentacao
+- Mouse para orientacao da camera
+- Shift para corrida
+- Escape para liberar o cursor
+- Clique esquerdo para voltar a travar o cursor
+
+SECAO 7 - Planejamento do Repositorio GitHub
+
+Nome sugerido do repositorio: fabrica-segura-vr
+
+Fluxo Git adotado:
+
+- main
+- develop
+- feature/*
+- release/v1.0.0
+
+Etapas principais registradas no historico do projeto:
+
+- configuracao inicial do Unity
+- criacao da cena principal
+- implementacao da movimentacao no PC
+- implementacao da parada de emergencia
+- configuracao Android/XR
+- polimento visual da cena
+- documentacao final
+
+SECAO 8 - Plano de Execucao Passo a Passo
+
+1. Criar projeto Unity
+2. Configurar Git
+3. Criar cena principal
+4. Montar ambiente industrial
+5. Implementar movimentacao
+6. Implementar botao de emergencia
+7. Configurar Android/XR
+8. Polir visualmente a cena
+9. Criar documentacao
+10. Preparar release e envio no Homero
+
+SECAO 9 - Reflexao Final
+
+O desenvolvimento do projeto consolidou aprendizados tecnicos e de organizacao. Entre os principais pontos, destacam-se a estruturacao de uma cena 3D coerente, a implementacao de interacao funcional em C#, a configuracao de um projeto preparado para XR e o uso de Git/Gitflow para dividir entregas em etapas controladas. As dificuldades passaram principalmente por ajustes de cena, organizacao visual e alinhamento entre a experiencia no Editor e a preparacao para dispositivos XR. A documentacao final se mostrou importante para registrar as decisoes do projeto e facilitar futuras entregas.
+
+Como melhorias futuras, o projeto pode evoluir com:
+
+- suporte completo ao headset
+- mais interacoes operacionais
+- animacao da esteira
+- checklist de seguranca
+- sons industriais
+- avaliacao do usuario
