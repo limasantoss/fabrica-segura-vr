@@ -1042,7 +1042,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 08db7ef5834b4412807aac2b1acb100c, type: 2}
+  - {fileID: 2100000, guid: ad8dfdf0844e47878e0caccfbaa777ab, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1381,7 +1381,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 9dc62b9d9649445da64336a4d9ed429a, type: 2}
+  - {fileID: 2100000, guid: 9c73bade35ae40d3aeb345d87f4a84d5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1791,6 +1791,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1141618772}
+  - component: {fileID: 1141618775}
+  - component: {fileID: 1141618774}
+  - component: {fileID: 1141618773}
   m_Layer: 0
   m_Name: Botao_Emergencia
   m_TagString: Untagged
@@ -1815,6 +1818,168 @@ Transform:
   - {fileID: 560033103}
   m_Father: {fileID: 1830287263}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &1141618773
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1141618771}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 10
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.35
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!135 &1141618774
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1141618771}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.8
+  m_Center: {x: 0, y: 0.9, z: 0}
+--- !u!114 &1141618775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1141618771}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5c8777bbd1970a42ad234ba16ad7e41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BotaoEmergenciaInterativo
+  jogador: {fileID: 574213}
+  luzStatusRenderer: {fileID: 1405363096}
+  botaoRenderer: {fileID: 1726918535}
+  maquinaRenderers:
+  - {fileID: 1162075243}
+  - {fileID: 1424957335}
+  - {fileID: 1704469488}
+  esteiraRenderers:
+  - {fileID: 812436842}
+  - {fileID: 830160118}
+  - {fileID: 1778390347}
+  - {fileID: 1186970046}
+  painelRenderers:
+  - {fileID: 166032457}
+  - {fileID: 964679419}
+  textoInstrucao: {fileID: 345269767}
+  textoPainel: {fileID: 1510211705}
+  audioSource: {fileID: 1141618773}
+  materialLuzNormal: {fileID: 2100000, guid: 9dc62b9d9649445da64336a4d9ed429a, type: 2}
+  materialLuzEmergencia: {fileID: 2100000, guid: 2f119e968807490f8b1d9a6c1309c9aa, type: 2}
+  materialBotaoNormal: {fileID: 2100000, guid: abeda3c1e446441681852afc3e3d7e4f, type: 2}
+  materialBotaoEmergencia: {fileID: 2100000, guid: 2f119e968807490f8b1d9a6c1309c9aa, type: 2}
+  materialMaquinaNormal: {fileID: 2100000, guid: 08db7ef5834b4412807aac2b1acb100c, type: 2}
+  materialEsteiraNormal: {fileID: 2100000, guid: ad8dfdf0844e47878e0caccfbaa777ab, type: 2}
+  materialPainelNormal: {fileID: 2100000, guid: 9c73bade35ae40d3aeb345d87f4a84d5, type: 2}
+  materialAlerta: {fileID: 2100000, guid: 2f119e968807490f8b1d9a6c1309c9aa, type: 2}
+  distanciaInteracao: 2.5
+  mensagemInicial: "Treinamento de Seguran\xE7a Industrial"
+  mensagemAproximacao: "Pressione E para acionar a parada de emerg\xEAncia."
+  mensagemRearme: "Pressione E para restabelecer a linha com seguran\xE7a."
+  mensagemEmergencia: "Parada de emerg\xEAncia acionada com seguran\xE7a."
+  mensagemNormal: Linha operando normalmente.
 --- !u!1 &1154830157
 GameObject:
   m_ObjectHideFlags: 0
@@ -2021,7 +2186,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 08db7ef5834b4412807aac2b1acb100c, type: 2}
+  - {fileID: 2100000, guid: ad8dfdf0844e47878e0caccfbaa777ab, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2359,7 +2524,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 9c73bade35ae40d3aeb345d87f4a84d5, type: 2}
+  - {fileID: 2100000, guid: 08db7ef5834b4412807aac2b1acb100c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2565,7 +2730,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1510211703}
-  m_Text: PAINEL
+  m_Text: "Treinamento de Seguran\xE7a Industrial"
   m_OffsetZ: 0
   m_CharacterSize: 0.08
   m_LineSpacing: 1
@@ -3225,7 +3390,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 08db7ef5834b4412807aac2b1acb100c, type: 2}
+  - {fileID: 2100000, guid: abeda3c1e446441681852afc3e3d7e4f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3371,7 +3536,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 08db7ef5834b4412807aac2b1acb100c, type: 2}
+  - {fileID: 2100000, guid: ad8dfdf0844e47878e0caccfbaa777ab, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
