@@ -1,0 +1,7 @@
+﻿Nome do projeto: Fábrica Segura VR
+Tema: Treinamento de Segurança em Smart Factory
+Objetivo: criar uma experiência VR de treinamento industrial no Metaverso
+Interação principal: botão de emergência acionado com a tecla E
+Feedback esperado: mudança de luz, máquina, painel e som
+Controles planejados: W/A/S/D, mouse, Shift, E e Esc
+Entregáveis planejados: projeto Unity no GitHub, README, relatório técnico e link-repositorio.txt
