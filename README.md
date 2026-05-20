@@ -85,9 +85,3 @@ Assets/FabricaSeguraVR/
 - `Luz_Status`
 - `Texto_Instrucao`
 - `Placas_Seguranca`
-
-## Processo de Desenvolvimento
-
-O desenvolvimento passou por configuracao inicial do projeto Unity, criacao da cena industrial, implementacao da movimentacao para PC/Editor, criacao da interacao do botao de emergencia, configuracao para Android/XR, polimento visual manual da cena e consolidacao da documentacao final.
-
-
